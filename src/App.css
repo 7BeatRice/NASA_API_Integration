@@ -1,0 +1,41 @@
+.app {
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  padding: 20px;
+  background: #1e1e1e;
+  color: #f0f0f0;
+}
+
+.discover-btn {
+  background: #d97706;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.mars-img {
+  max-width: 80%;
+  border-radius: 10px;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+}
+
+.clickable {
+  cursor: pointer;
+  color: #fbbf24;
+  text-decoration: underline;
+}
+
+.banned-item {
+  background: #ef4444;
+  color: white;
+  margin: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+}
