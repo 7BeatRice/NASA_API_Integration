@@ -1,4 +1,4 @@
-# Web Development Project 4 - NASA_API_Integration
+# Web Development Project 4 - Harvard_Mueseum_API_Integration
 
 Submitted by: Beatrice Olaosebikan
 
